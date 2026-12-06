@@ -1,11 +1,11 @@
 Data,Descricao,Categoria,Tipo,Valor
 2026-11-05,Salário Mensal,Renda,Entrada, 1995.50
-2026-11-06,Internet, 110.00
-2026-11-07,Transporte, 350.00
+2026-11-06,Internet,Saída, 110.00
+2026-11-07,Transporte,Saída, 350.00
 2026-11-10,Lanches,Lazer,Saída,100.00
-2026-11-15,Compras(Shopee/Shein), 150.00
+2026-11-15,Compras(Shopee/Shein),Saída, 150.00
 2026-12-05,Salário Mensal,Renda,Entrada, 1995.50
-2026-12-06,Internet, 110.00
-2026-12-06,Transporte, 350.00
+2026-12-06,Internet,Saída, 110.00
+2026-12-06,Transporte,Saída, 350.00
 2026-12-06,Lanches,Lazer,Saída,100.00
-2026-12-06,Compras(Shopee/Shein), 40.00
+2026-12-06,Compras(Shopee/Shein),Saída, 40.00
