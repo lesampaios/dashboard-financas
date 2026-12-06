@@ -18,7 +18,7 @@ Painel interativo desenvolvido em Python com Streamlit, Pandas e Plotly para aco
 ## Como Executar
 1. Clone este repositório:
     '''bash
-    git clone https://github.com/lmss_code/dashboard-financas.git
+    git clone https://github.com/lesampaios/dashboard-financas.git
     ''' 
 2. Acesse a pasta do projeto e instale as dependências:
     '''bash
